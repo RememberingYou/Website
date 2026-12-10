@@ -1,0 +1,80 @@
+---
+layout: default
+title: Home
+permalink: /
+seo_title: "Psychiatric Care for People of Color in RI | Remembering You"
+description: "Culturally responsive psychiatric evaluations, medication management and therapy for people of color. Johnston, Rhode Island, and video visits."
+---
+<section class="wrap hero">
+  <div class="hero-copy">
+    <h1>Psychiatric care for people of color</h1>
+    <p class="lede">Care that takes your culture, your family and your experience of race seriously. Evaluations, medication management and therapy in Johnston, Rhode Island, and by video.</p>
+    <p class="actions"><a class="btn" href="{{ '/contact/' | relative_url }}">Request an appointment</a><a class="btn quiet" href="{{ '/specialties/' | relative_url }}">See specialties</a></p>
+  </div>
+  {% include bloom.html %}
+</section>
+
+<section class="wrap">
+  <div class="glass split">
+    <div>
+      <h2>You can bring all of it</h2>
+      <p>Many people of color have good reasons to be careful with mental health care: being brushed off, being misread, or growing up hearing that you handle things privately.</p>
+      <p>At Remembering You, those experiences belong in the conversation. The practice studies how bias and stigma affect under-represented and multi-ethnic communities, and lets that shape your care. Everyone is welcome.</p>
+      <p><a href="{{ '/about/' | relative_url }}">Meet your provider</a></p>
+    </div>
+    <ul class="concerns">
+      <li>Racial stress and discrimination at work or school</li>
+      <li>Stigma about therapy or medication at home</li>
+      <li>First-generation and immigrant family pressure</li>
+      <li>Always having to be the strong one</li>
+      <li>Living between more than one culture</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>What we help with</h2>
+  <ul class="topics">
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#anxiety">Anxiety</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#depression">Depression</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#womens">Women's and maternal mental health</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#adhd">ADHD</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#trauma">Trauma and PTSD</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#stress">Stress and burnout</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#grief">Grief and loss</a></li>
+    <li><a class="glass" href="{{ '/specialties/' | relative_url }}#identity">Identity, family and relationships</a></li>
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>How starting care works</h2>
+  <ol class="steps glass">
+    <li><h3>Reach out</h3><p>Send a request, check your insurance and choose a time.</p></li>
+    <li><h3>First visit</h3><p>A psychiatric evaluation where you tell your story at your own pace.</p></li>
+    <li><h3>Plan together</h3><p>Medication, therapy or both, agreed with you.</p></li>
+    <li><h3>Follow up</h3><p>Check what is working and adjust as life changes.</p></li>
+  </ol>
+</section>
+
+{% if site.posts.size > 0 %}
+<section class="wrap">
+  <h2>From the blog</h2>
+  <div class="posts">
+    {% for post in site.posts limit: 2 %}
+    <a class="glass post-card" href="{{ post.url | relative_url }}">
+      <h3>{{ post.title }}</h3>
+      <p>{{ post.description }}</p>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<section class="wrap">
+  <div class="glass cta">
+    <h2>Feel like yourself again</h2>
+    <p>Start with a short message. Nothing you send commits you to treatment.</p>
+    <p class="actions"><a class="btn" href="{{ '/contact/' | relative_url }}">Contact the practice</a></p>
+  </div>
+</section>

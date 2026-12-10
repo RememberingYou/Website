@@ -1,0 +1,52 @@
+---
+layout: default
+title: Specialties
+permalink: /specialties/
+seo_title: "BIPOC Mental Health, Anxiety & ADHD Care in Rhode Island"
+description: "Specialty care for people of color: anxiety, depression, ADHD, trauma, postpartum and women's mental health. Medication management and therapy in RI."
+faqs:
+  - q: "Do you only see people of color?"
+    a: "No. Working with people of color and multi-ethnic communities is a specialty of the practice, and everyone is welcome."
+  - q: "Is a psychiatric nurse practitioner the same as a psychiatrist?"
+    a: "No. A psychiatrist is a medical doctor. A psychiatric-mental health nurse practitioner is an advanced practice registered nurse with graduate psychiatric training who can evaluate, diagnose and prescribe medication."
+  - q: "Do I have to take medication?"
+    a: "The decision is not made for you. You talk through the options, including therapy, and agree on a plan together."
+---
+<div class="wrap">
+  <header class="page-head">
+    <h1>Specialties</h1>
+    <p class="lede">Culturally responsive psychiatric care for teens, adults and older adults in Rhode Island.</p>
+  </header>
+
+  <section class="glass feature" id="people-of-color">
+    <h2>Mental health care for people of color</h2>
+    <p>This is the heart of the practice. Symptoms do not happen apart from your life. Racism, bias at work, family expectations, faith, migration and community silence can all shape how distress shows up and what feels safe to say.</p>
+    <p>Care here is built to take that context seriously, so you spend less of your visit justifying your experience and more of it getting help.</p>
+  </section>
+
+  <div class="glass rows">
+    <section id="anxiety"><h2>Anxiety</h2><p>Constant worry, panic, racing thoughts, trouble sleeping, or tension you can't switch off.</p></section>
+    <section id="depression"><h2>Depression</h2><p>Low mood, numbness, irritability, exhaustion, or losing interest in what used to matter to you.</p></section>
+    <section id="womens"><h2>Women's and maternal mental health</h2><p>Mood and anxiety changes during pregnancy, after birth and through other life transitions.</p></section>
+    <section id="adhd"><h2>ADHD</h2><p>Focus, follow-through and organization struggles, including ones that were missed or mislabeled when you were younger.</p></section>
+    <section id="trauma"><h2>Trauma and PTSD</h2><p>The lasting effects of frightening or painful experiences, including those tied to racism.</p></section>
+    <section id="stress"><h2>Stress and burnout</h2><p>Carrying work, school, caregiving and everyone else's needs until there is little left for you.</p></section>
+    <section id="grief"><h2>Grief and loss</h2><p>Mourning a person, a relationship, a home or the life you expected.</p></section>
+    <section id="identity"><h2>Identity, family and relationships</h2><p>Cultural identity, family conflict, anger, relationship strain and living with a chronic condition.</p></section>
+  </div>
+
+  <h2>Services</h2>
+  <div class="services">
+    <div class="glass"><h3>Psychiatric evaluation</h3><p>A first, thorough look at your symptoms, history and goals.</p></div>
+    <div class="glass"><h3>Medication management</h3><p>Prescribing and follow-up, with side effects and your preferences taken seriously.</p></div>
+    <div class="glass"><h3>Individual therapy</h3><p>One-to-one sessions, including cognitive behavioral therapy (CBT).</p></div>
+    <div class="glass"><h3>Video visits</h3><p>Care from home for people located in Rhode Island.</p></div>
+  </div>
+
+  <h2>Common questions</h2>
+  <div class="faq">
+    {% for f in page.faqs %}<details class="glass"><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </div>
+
+  <p class="actions center"><a class="btn" href="{{ '/contact/' | relative_url }}">Request an appointment</a></p>
+</div>

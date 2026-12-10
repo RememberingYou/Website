@@ -1,0 +1,17 @@
+title: "Remembering You: Psychiatric and Therapeutic Services"
+short_title: "Remembering You"
+description: "Culturally responsive psychiatric care for people of color in Johnston, Rhode Island, and by video."
+lang: en-US
+timezone: America/New_York
+# Leave url and baseurl unset: GitHub Pages fills them in from your domain.
+plugins:
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: { path: "", type: "posts" }
+    values:
+      layout: post
+      permalink: /blog/:title/
+      author: "Munirat Adebimpe, APRN, PMHNP-BC"
+exclude:
+  - README.md

@@ -1,0 +1,57 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+seo_title: "Contact Psychiatric Care in Johnston, RI | Remembering You"
+description: "Request a psychiatric appointment with Remembering You in Johnston, Rhode Island. In-office address, video visits and online booking."
+---
+{% assign d = site.data.practice %}
+{% assign practice_email = d.email | default: "" %}
+<div class="wrap">
+  <header class="page-head">
+    <h1>Contact</h1>
+    <p class="lede">Request an appointment or ask a question.</p>
+  </header>
+
+  <p class="glass alert"><strong>In a crisis?</strong> Don't wait for a reply. Call or text <a href="tel:988">988</a> (Suicide and Crisis Lifeline), call <a href="tel:911">911</a> or go to the nearest emergency room.</p>
+
+  <div class="contact-grid">
+    {% if d.show_review_marks or practice_email != "" %}
+    <form class="glass panel" id="contact-form" data-email="{{ d.email }}" novalidate>
+      <h2>Send a message</h2>
+      <label for="name">Your name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="phone">Phone (optional)</label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel">
+      <label for="topic">How can we help?</label>
+      <select id="topic" name="topic">
+        <option>New appointment</option>
+        <option>Insurance question</option>
+        <option>Referring someone</option>
+        <option>Something else</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="4" aria-describedby="privacy"></textarea>
+      <p id="privacy" class="hint">Email is not fully private. Please leave out health details.</p>
+      <button class="btn" type="submit">Open email to send</button>
+      <p class="status" role="status"></p>
+    </form>
+    {% else %}
+    <div class="glass panel"><h2>Request an appointment</h2><p>Use the online booking link or phone number shown here.</p></div>
+    {% endif %}
+
+    <div class="glass panel details">
+      <h2>Practice details</h2>
+      <h3>Office</h3>
+      <p class="needs-review">{{ d.street }}<br>{{ d.city }}, {{ d.state }} {{ d.zip }}</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query={{ d.street | append: ', ' | append: d.city | append: ', ' | append: d.state | append: ' ' | append: d.zip | url_encode }}">Get directions</a></p>
+      {% if d.phone and d.phone != "" %}<h3>Phone</h3><p><a href="tel:{{ d.phone }}">{{ d.phone }}</a></p>{% elsif d.show_review_marks %}<h3>Phone</h3><p class="needs-review">Add your phone number</p>{% endif %}
+      {% if d.email and d.email != "" %}<h3>Email</h3><p><a href="mailto:{{ d.email }}">{{ d.email }}</a></p>{% elsif d.show_review_marks %}<h3>Email</h3><p class="needs-review">Add your email address</p>{% endif %}
+      <h3>Video visits</h3>
+      <p>For people located in Rhode Island.</p>
+      {% if d.booking_url and d.booking_url != "" %}<p class="needs-review"><a class="btn quiet" href="{{ d.booking_url }}">Book online with Headway</a></p>{% endif %}
+    </div>
+  </div>
+</div>

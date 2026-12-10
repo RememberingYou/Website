@@ -1,0 +1,25 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+seo_title: "Mental Health Blog for People of Color | Remembering You"
+description: "Plain-language articles on mental health, culture and starting psychiatric care, from Remembering You in Rhode Island."
+---
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>Blog</h1>
+    <p class="lede">Plain-language writing on mental health, culture and getting care.</p>
+  </header>
+  <div class="posts stack">
+    {% for post in site.posts %}
+    <a class="glass post-card" href="{{ post.url | relative_url }}">
+      {% if post.image and post.image != "" %}<img src="{{ post.image | relative_url }}" alt="{{ post.image_alt | escape }}" loading="lazy">{% endif %}
+      <h2>{{ post.title }}</h2>
+      <p>{{ post.description }}</p>
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time>
+    </a>
+    {% else %}
+    <p class="glass panel">The first post is on its way.</p>
+    {% endfor %}
+  </div>
+</div>

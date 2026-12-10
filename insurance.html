@@ -1,0 +1,50 @@
+---
+layout: default
+title: Insurance
+permalink: /insurance/
+seo_title: "Insurance for Psychiatry in Johnston RI | Remembering You"
+description: "Insurance plans for psychiatric care and therapy with Remembering You in Rhode Island, plus how to check your mental health benefits."
+faqs:
+  - q: "Does insurance cover video visits?"
+    a: "Many plans cover mental health visits by video, but coverage varies. Ask your insurer before your first appointment."
+  - q: "What if my plan is not listed?"
+    a: "Contact the practice to ask about your options before booking."
+---
+{% assign d = site.data.practice %}
+<div class="wrap narrow">
+  <header class="page-head">
+    <h1>Insurance</h1>
+    <p class="lede">Look for your plan, then confirm your benefits before your first visit.</p>
+  </header>
+
+  <section class="glass panel">
+    <h2>Plans accepted</h2>
+    <ul class="plans needs-review">
+      {% for plan in d.insurance %}<li>{{ plan }}</li>{% endfor %}
+    </ul>
+    <p>Which plans apply can depend on how you book, and networks change. Please verify yours before your visit.</p>
+  </section>
+
+  <section class="glass panel">
+    <h2>Check your benefits</h2>
+    <ol class="checklist">
+      <li>Call the member services number on the back of your insurance card.</li>
+      <li>Ask whether Munirat Adebimpe, PMHNP-BC, is in your plan's network.</li>
+      <li>Ask about outpatient mental health and video visit coverage.</li>
+      <li>Write down your copay, coinsurance and remaining deductible.</li>
+      <li>Ask whether you need a referral or prior authorization.</li>
+    </ol>
+  </section>
+
+  <section class="glass panel">
+    <h2>Good Faith Estimate</h2>
+    <p>If you don't have insurance or choose not to use it, you have the right under the No Surprises Act to a Good Faith Estimate of the expected cost of your care. Ask for one when you schedule, and keep a copy. Learn more at <a href="https://www.cms.gov/nosurprises">cms.gov/nosurprises</a>.</p>
+  </section>
+
+  <h2>Common questions</h2>
+  <div class="faq">
+    {% for f in page.faqs %}<details class="glass"><summary>{{ f.q }}</summary><p>{{ f.a }}</p></details>{% endfor %}
+  </div>
+
+  <p class="actions center"><a class="btn" href="{{ '/contact/' | relative_url }}">Ask about your plan</a></p>
+</div>

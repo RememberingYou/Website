@@ -1,0 +1,47 @@
+---
+layout: default
+title: About me
+permalink: /about/
+seo_title: "Munirat Adebimpe, PMHNP-BC | Black Mental Health Provider RI"
+description: "Meet Munirat Adebimpe, a Nigerian American, board-certified psychiatric nurse practitioner in Rhode Island focused on care for people of color."
+---
+<div class="wrap">
+  <header class="page-head">
+    <h1>About me</h1>
+    <p class="lede">I'm Munirat Adebimpe, APRN, PMHNP-BC, a board-certified psychiatric-mental health nurse practitioner and the owner of Remembering You.</p>
+  </header>
+
+  <div class="about-grid">
+    {% assign d = site.data.practice %}
+    {% if d.photo and d.photo != "" %}
+    <figure class="glass portrait"><img class="photo" src="{{ d.photo | relative_url }}" alt="Munirat Adebimpe, psychiatric nurse practitioner"></figure>
+    {% else %}
+    <figure class="glass portrait needs-review">
+      <img src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="120" height="120">
+      <figcaption>Your photo goes here</figcaption>
+    </figure>
+    {% endif %}
+    <div class="glass prose">
+      <p>I'm Nigerian American, and my practice provides psychiatric and behavioral health care to people in under-represented communities.</p>
+      <p>My focus is anxiety, depression and women's mental health, with particular attention to Black, Indigenous and other people of color, including Nigerian American communities.</p>
+      <h2>How I work with you</h2>
+      <p>I listen without judgment. I explain your diagnosis, your treatment options and what recovery can look like in clear language. Then we agree on a plan together and change it when it needs changing.</p>
+      <p>Part of my work is breaking down the stigma that keeps people from asking for help, whether it comes from family, community, surroundings or from inside.</p>
+      <h2>Your first visit</h2>
+      <p>My aim is a warm space where you can share your story at your own pace and we can begin building your care plan.</p>
+    </div>
+  </div>
+
+  <section class="glass creds">
+    <h2>Training and credentials</h2>
+    <dl>
+      <div><dt>Certification</dt><dd>Board-certified Psychiatric-Mental Health Nurse Practitioner (ANCC)</dd></div>
+      <div><dt>Education</dt><dd>MSN, MGH Institute of Health Professions<br>MS, University of Rhode Island</dd></div>
+      <div><dt>Background</dt><dd>Psychiatric emergency assessment and community behavioral health</dd></div>
+      <div><dt>Licensed in</dt><dd>Rhode Island</dd></div>
+      <div><dt>Languages</dt><dd>English<br><span class="needs-review">Also Yoruba and Spanish</span></dd></div>
+    </dl>
+  </section>
+
+  <p class="actions center"><a class="btn" href="{{ '/contact/' | relative_url }}">Request an appointment</a></p>
+</div>
